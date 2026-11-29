@@ -1402,3 +1402,4 @@ body.has-ck .fab{bottom:7rem}
 @media (min-width:641px) and (max-width:960px){.hero__magia{text-align:center}}
 @media (max-width:640px){.hero__magia{margin-top:.8rem;font-size:1.15rem}}
 @media (max-width:640px){.hero__magia{text-align:center;text-wrap:balance;font-size:1.1rem}}
+.hero__magia{text-wrap:balance}
