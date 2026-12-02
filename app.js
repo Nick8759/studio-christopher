@@ -96,6 +96,7 @@
     }
     onair.classList.toggle('is-live', live);
     $('#onairLabel').textContent = live ? 'In onda ora' : 'Prossima diretta';
+    const lv = $('#diretta'); if (lv) { lv.classList.toggle('is-live', live); const st = $('#liveState'); if (st) st.textContent = live ? 'Christopher è in onda ora' : 'Diretta streaming'; }
     const day = next.toLocaleDateString('it-IT', { weekday: 'long', day: 'numeric', month: 'long' });
     $('#onairWhen').textContent = live ? 'Sintonizzati su Canale Italia' : `${day[0].toUpperCase() + day.slice(1)} · ore ${String(next.getHours()).padStart(2,'0')}:${String(next.getMinutes()).padStart(2,'0')}`;
     const ms = live ? 0 : next - now;
@@ -448,4 +449,10 @@
     done();
   });
   document.querySelectorAll('[data-ck-open]').forEach(function(b){ b.addEventListener('click', open); });
+})();
+
+/* ---------- Diretta streaming Canale Italia ---------- */
+(() => {
+  const oa = document.getElementById('onair');
+  if (oa) { oa.style.cursor = 'pointer'; oa.title = 'Guarda la diretta'; oa.addEventListener('click', () => document.getElementById('diretta').scrollIntoView({ behavior: 'smooth' })); }
 })();

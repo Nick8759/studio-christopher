@@ -1403,3 +1403,48 @@ body.has-ck .fab{bottom:7rem}
 @media (max-width:640px){.hero__magia{margin-top:.8rem;font-size:1.15rem}}
 @media (max-width:640px){.hero__magia{text-align:center;text-wrap:balance;font-size:1.1rem}}
 .hero__magia{text-wrap:balance}
+/* ---------- Diretta streaming Canale Italia ---------- */
+.nav__live{display:inline-flex;align-items:center;gap:.4rem;color:var(--text)!important;font-weight:600}
+.nav__dot{width:8px;height:8px;border-radius:50%;background:var(--red);box-shadow:0 0 0 0 rgba(224,72,61,.6);animation:liveDot 1.6s infinite}
+@keyframes liveDot{0%{box-shadow:0 0 0 0 rgba(224,72,61,.6)}70%{box-shadow:0 0 0 8px rgba(224,72,61,0)}100%{box-shadow:0 0 0 0 rgba(224,72,61,0)}}
+.live{position:relative;overflow:hidden}
+.live::before{content:"";position:absolute;left:50%;top:38%;width:min(1100px,120vw);height:520px;transform:translate(-50%,-50%);background:radial-gradient(ellipse at center,rgba(224,72,61,.16),rgba(212,176,106,.08) 45%,transparent 70%);pointer-events:none}
+.live .wrap{position:relative;max-width:1040px}
+.live__head{display:flex;justify-content:center}
+.live__head .eyebrow{margin-bottom:1.2rem}
+.live__led{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--red);animation:liveDot 1.6s infinite}
+.live__tv{border-radius:var(--r-lg);padding:clamp(8px,1.2vw,14px);background:linear-gradient(145deg,#2a2433,#0b0910);border:1px solid rgba(212,176,106,.35);box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 70px -25px rgba(212,176,106,.45)}
+.live__screen{position:relative;aspect-ratio:16/9;border-radius:calc(var(--r-lg) - 8px);overflow:hidden;background:#000}
+.live__screen iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.live__start{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1.1rem;width:100%;cursor:pointer;color:#fff;background:radial-gradient(ellipse at center,#1d1726 0%,#050407 75%);border:0}
+.live__poster{width:clamp(150px,26%,260px);height:auto;filter:drop-shadow(0 8px 24px rgba(0,0,0,.7))}
+.live__play{display:grid;place-items:center;width:clamp(64px,9vw,88px);height:clamp(64px,9vw,88px);border-radius:50%;background:var(--red);color:#fff;box-shadow:0 0 0 0 rgba(224,72,61,.55);animation:liveDot 1.8s infinite;transition:transform .3s var(--ease)}
+.live__start:hover .live__play{transform:scale(1.08)}
+.live__hint{font-size:var(--text-sm);letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.8)}
+.live__bar{display:flex;align-items:center;gap:.9rem;flex-wrap:wrap;padding:.75rem .5rem .2rem;font-size:var(--text-sm);color:#d8cfbf}
+.live__tag{display:inline-flex;align-items:center;gap:.4rem;padding:.2rem .6rem;border-radius:6px;background:var(--red);color:#fff;font-weight:700;font-size:.75rem;letter-spacing:.12em}
+.live__tag .live__led{width:7px;height:7px;background:#fff}
+.live__ext{margin-left:auto;color:#e6c787;text-decoration:none}
+.live__ext:hover{text-decoration:underline}
+.live__title{text-align:center;font-family:var(--font-display);font-weight:600;font-size:clamp(2.4rem,1.6rem + 3.4vw,4.4rem);line-height:1.05;margin-top:clamp(1.6rem,3vw,2.4rem)}
+.live__title em{font-style:italic}
+.live__when{text-align:center;max-width:46ch;margin:1rem auto 0;color:var(--muted);text-wrap:balance}
+.live__when b{color:var(--text)}
+.live.is-live .live__tv{border-color:rgba(224,72,61,.7);box-shadow:0 40px 90px -40px rgba(0,0,0,.9),0 0 80px -20px rgba(224,72,61,.6)}
+@media (max-width:640px){
+  .live__bar{justify-content:center;text-align:center;gap:.5rem .8rem}
+  .live__ext{margin-left:0}
+  .live__hint{font-size:.75rem}
+  .live__title{font-size:2.3rem}
+}
+@media (prefers-reduced-motion:reduce){.nav__dot,.live__led,.live__play{animation:none}}
+@media (min-width:961px) and (max-width:1560px){.nav{gap:1rem}}
+@media (min-width:961px) and (max-width:1240px){.nav{gap:.8rem}}
+@media (min-width:961px) and (max-width:1300px){.nav{gap:.75rem}.nav a{font-size:.8125rem}}
+@media (min-width:961px) and (max-width:1080px){.header__actions .btn--gold.hide-sm{display:none}}
+.live__eyebrow{text-align:center;justify-content:center;line-height:1.5}
+.live__title{text-wrap:balance}
+.live__note{text-align:center;font-size:var(--text-sm);color:var(--muted);margin-top:.6rem}
+.live__eyebrow{display:block}
+.live__eyebrow .live__led{vertical-align:middle;margin:-2px .5rem 0 0}
+.live__eyebrow .notranslate{white-space:nowrap}
