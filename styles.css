@@ -1448,3 +1448,7 @@ body.has-ck .fab{bottom:7rem}
 .live__eyebrow{display:block}
 .live__eyebrow .live__led{vertical-align:middle;margin:-2px .5rem 0 0}
 .live__eyebrow .notranslate{white-space:nowrap}
+@media (max-width:640px){.channel__cta{display:grid;grid-template-columns:1fr;gap:.6rem}.channel__cta .btn{width:100%;justify-content:center;padding-inline:1.1rem;font-size:.875rem;white-space:normal;text-align:center}}
+@media (max-width:380px){.channel__cta .btn{font-size:.78rem;padding-inline:.8rem;letter-spacing:0}}
+@media (max-width:640px){.channel__avatar{width:88px;height:88px;min-width:88px;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;flex-shrink:0}.channel__in{grid-template-columns:88px minmax(0,1fr);gap:1.1rem}}
+@media (max-width:640px){.channel__title{font-size:1.44rem}}
