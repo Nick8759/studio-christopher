@@ -1452,3 +1452,8 @@ body.has-ck .fab{bottom:7rem}
 @media (max-width:380px){.channel__cta .btn{font-size:.78rem;padding-inline:.8rem;letter-spacing:0}}
 @media (max-width:640px){.channel__avatar{width:88px;height:88px;min-width:88px;aspect-ratio:1/1;object-fit:cover;object-position:50% 30%;border-radius:50%;flex-shrink:0}.channel__in{grid-template-columns:88px minmax(0,1fr);gap:1.1rem}}
 @media (max-width:640px){.channel__title{font-size:1.44rem}}
+/* Diretta: schermo intero visibile dopo il clic su "Diretta" (computer) */
+@media (min-width:961px){
+  #diretta.live{padding-top:clamp(1.5rem,3vw,2.5rem)}
+  .live__tv{max-width:calc((100svh - 310px) * 16 / 9 + 28px);margin-inline:auto}
+}
